@@ -35,11 +35,11 @@
 					} else if (computerMove === "Paper") {
 						result = "You Lose"
 					} else if (computerMove === "Scissors") {
-						result = "You Win"
+						result = "My Win"
 					}
 				} else if (playerMove === "Paper") {
 					if (computerMove === "Rock") {
-						result = "You Win"
+						result = "My Win"
 					} else if (computerMove === "Paper") {
 						result = "Tie"
 					} else if (computerMove === "Scissors") {
@@ -49,7 +49,7 @@
 					if (computerMove === "Rock") {
 						result = "You Lose"
 					} else if (computerMove === "Paper") {
-						result = "You Win"
+						result = "My Win"
 					} else if (computerMove === "Scissors") {
 						result = "Tie"
 					}
